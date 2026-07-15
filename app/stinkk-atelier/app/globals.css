@@ -1,0 +1,101 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Neue Montreal', 'Satoshi', 'Inter', sans-serif;
+  background-color: #090909;
+  color: #F5F5F3;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: #F5F5F3;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ECEAE6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: 'Canela', 'Cormorant Garamond', serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header, .site-footer {
+  padding: 20px 0;
+}
+
+.site-footer {
+  text-align: center;
+  border-top: 1px solid #252525;
+}
+
+.auth-page, .shop-page, .atelier-page, .journal-page, .projects-page, .contact-page, .settings-page {
+  padding: 60px 0;
+}
+
+.auth-card, .project-card, .journal-card {
+  background-color: #171717;
+  border: 1px solid #252525;
+  padding: 40px;
+  margin: 20px 0;
+  border-radius: 4px;
+}
+
+.btn {
+  background-color: #252525;
+  color: #F5F5F3;
+  border: 1px solid transparent;
+  padding: 15px 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: transparent;
+  border-color: #ECEAE6;
+}
+
+input, textarea {
+  background-color: #171717;
+  color: #F5F5F3;
+  border: 1px solid #252525;
+  padding: 10px;
+  width: 100%;
+  margin: 10px 0;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #ECEAE6;
+}
+
+.loading-screen {
+  background-color: #090909;
+  color: #F5F5F3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.page-transition {
+  transition: opacity 0.5s ease;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 10px;
+  }
+}

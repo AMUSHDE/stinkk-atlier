@@ -1,0 +1,132 @@
+:root {
+  --primary-background: #090909;
+  --secondary-background: #111111;
+  --card-background: #171717;
+  --border-color: #252525;
+  --primary-text: #F5F5F3;
+  --secondary-text: #A0A0A0;
+  --muted-text: #6D6D6D;
+  --accent-color: #ECEAE6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Satoshi', sans-serif;
+  background-color: var(--primary-background);
+  color: var(--primary-text);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Canela', serif;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-text);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.auth-page, .projects-section, .journal-section {
+  padding: 60px 0;
+}
+
+.auth-card, .project-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: var(--border-color);
+  color: var(--primary-text);
+  border: 1px solid var(--border-color);
+  padding: 15px 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--primary-text);
+  color: var(--border-color);
+}
+
+footer {
+  background-color: var(--secondary-background);
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer a {
+  color: var(--accent-color);
+}
+
+.sticky-navbar {
+  position: sticky;
+  top: 0;
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+
+.sticky-navbar.scrolled {
+  background-color: var(--secondary-background);
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--primary-text);
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+  }
+}
